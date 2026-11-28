@@ -1,155 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aviv Katz - Resume</title>
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-        header {
-            text-align: center;
-            margin-bottom: 30px;
-        }
-        h1 {
-            font-size: 28px;
-            margin-bottom: 5px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-        .contact-info {
-            font-size: 14px;
-            color: #555;
-        }
-        h2 {
-            font-size: 18px;
-            border-bottom: 2px solid #333;
-            padding-bottom: 5px;
-            margin-top: 25px;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-        }
-        .section {
-            margin-bottom: 20px;
-        }
-        .entry {
-            margin-bottom: 15px;
-        }
-        .entry-header {
-            margin-bottom: 5px;
-        }
-        .entry-title {
-            font-weight: bold;
-            font-size: 16px;
-        }
-        .entry-date {
-            float: right;
-            font-style: italic;
-            color: #555;
-        }
-        .clear {
-            clear: both;
-        }
-        ul {
-            margin-top: 5px;
-            margin-bottom: 10px;
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 6px;
-        }
-        p {
-            margin-top: 5px;
-            margin-bottom: 10px;
-            text-align: justify;
-        }
-        a {
-            color: #000;
-            text-decoration: none;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Aviv Katz - CV (Digital Design)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 11mm 13mm;
+    }
+    body {
+      font-family: Calibri, Arial, Helvetica, sans-serif;
+      font-size: 9.8pt;
+      line-height: 1.33;
+      color: #111111;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 9px;
+    }
+    .header h1 {
+      font-size: 17.5pt;
+      margin: 0 0 2px 0;
+      letter-spacing: 0.5px;
+    }
+    .header .subtitle {
+      font-size: 10.2pt;
+      font-weight: bold;
+      margin: 0 0 3px 0;
+      color: #222222;
+    }
+    .header .contact {
+      font-size: 9.3pt;
+      color: #333333;
+      margin: 0;
+    }
+    .header a {
+      color: #1155cc;
+      text-decoration: none;
+    }
+    h2 {
+      font-size: 10.8pt;
+      text-transform: uppercase;
+      border-bottom: 1px solid #222222;
+      padding-bottom: 2px;
+      margin: 10px 0 5px 0;
+      letter-spacing: 0.4px;
+    }
+    .entry {
+      margin-bottom: 6px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .entry-title {
+      font-weight: bold;
+    }
+    .entry-meta {
+      font-size: 9.3pt;
+      color: #333333;
+    }
+    .entry-sub {
+      font-style: italic;
+      margin-bottom: 2px;
+    }
+    ul {
+      margin: 2px 0 0 0;
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 2px;
+    }
+    .skills-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+    .skills-list li {
+      margin-bottom: 2.5px;
+    }
+  </style>
 </head>
 <body>
 
-    <header>
-        <h1>Aviv Katz</h1>
-        <div class="contact-info">
-            Be'er Sheva, Israel | 055-881-1625 | <a href="mailto:avivkatz550@gmail.com">avivkatz550@gmail.com</a> | <a href="#">LinkedIn Profile</a>
-        </div>
-    </header>
+  <div class="header">
+    <h1>AVIV KATZ</h1>
+    <p class="subtitle">B.Sc. Electrical &amp; Computer Engineering Student | Digital Design &amp; Hardware Engineering</p>
+    <p class="contact">
+      Beer-Sheva, Israel | 055-8811625 | avivkatz550@gmail.com |
+      <a href="[LinkedIn URL]">LinkedIn</a> |
+      <a href="[GitHub URL]">GitHub</a>
+    </p>
+  </div>
 
-    <section class="section">
-        <h2>Professional Summary</h2>
-        <p>Third-year B.Sc. student in Electrical and Computer Engineering at Ben-Gurion University of the Negev with a 92.7 GPA. Highly motivated and an independent learner with a proven ability to perform under pressure, demonstrated through active and intensive reserve duty in a special operations unit (Duvdevan) alongside demanding academic studies. Seeking a challenging student position in Hardware (Digital Design, Validation) or Software, where I can leverage my theoretical knowledge, practical skills, and teamwork abilities to contribute and grow professionally.</p>
-    </section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Ben-Gurion University of the Negev</span>
+      <span class="entry-meta">Beer-Sheva, Israel | 2024 – Expected 2028</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub">B.Sc. in Electrical &amp; Computer Engineering | <strong>GPA: 92.7</strong> (84 Credits Completed)</span>
+      <span class="entry-meta">Availability: Up to 2.5 days/week</span>
+    </div>
+    <ul>
+      <li><strong>Key Completed Courses:</strong> Logic Design (100), Probability Theory (100), Intro to Electrical Engineering (98), Electromagnetic Fields (97), Electricity Lab (97), Intro to Semiconductor Devices (95), Digital Systems (94), Fourier Analysis (94).</li>
+      <li><strong>In Progress (Current Semester):</strong> Intro to Digital Electronic Circuits, Intro to Analog Electronic Circuits, Electronic Circuits Lab, Data Structures, Physics of Semiconductor Devices, Intro to Signal Processing.</li>
+    </ul>
+  </div>
 
-    <section class="section">
-        <h2>Education</h2>
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">B.Sc. in Electrical and Computer Engineering, Ben-Gurion University of the Negev</span>
-                <span class="entry-date">2024 &ndash; 2028</span>
-                <div class="clear"></div>
-            </div>
-            <ul>
-                <li><strong>Current GPA:</strong> 92.7</li>
-                <li><strong>Relevant Coursework:</strong> Logic Design, Digital Systems, Computer Architecture, Introduction to Semiconductors, Linear Systems, Introduction to Programming.</li>
-            </ul>
-        </div>
-    </section>
+  <h2>Technical Skills</h2>
+  <ul class="skills-list">
+    <li><strong>Hardware &amp; EE Fundamentals:</strong> Digital Logic Design, Digital Systems, Digital &amp; Analog Electronic Circuits, Semiconductor Devices, Electromagnetic Fields, Signal Processing.</li>
+    <li><strong>Programming &amp; Scripting:</strong> Python (NumPy, SciPy, Matplotlib), MATLAB, Bash Scripting.</li>
+    <li><strong>Tools &amp; Environments:</strong> Linux (Ubuntu), Git, GitHub Actions, Docker.</li>
+    <li><strong>Algorithms &amp; Methods:</strong> Data Structures, Object-Oriented Programming (OOP), Graph Algorithms (Dijkstra, A*), Numerical Analysis, Finite Difference Method (FDM).</li>
+  </ul>
 
-    <section class="section">
-        <h2>Technical Skills</h2>
-        <ul>
-            <li><strong>Software &amp; Algorithms:</strong> Python, Data Structures (Linked Lists, Hash Maps), Algorithmic Problem Solving, Space and Time Complexity Optimization.</li>
-            <li><strong>Hardware &amp; Development:</strong> Logic Design, Mealy and Moore State Machines, Timing Constraints (t_setup, t_hold, t_pd), CMOS Gate Design, Processor Architectures (Simple RISC).</li>
-        </ul>
-    </section>
+  <h2>Technical &amp; Academic Projects</h2>
 
-    <section class="section">
-        <h2>Military Service</h2>
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">Active &amp; Reserve Service, "Duvdevan" Special Operations Unit, IDF</span>
-                <span class="entry-date">[Draft Year] &ndash; Present</span>
-                <div class="clear"></div>
-            </div>
-            <ul>
-                <li><strong>Active Reserve Duty (2023 &ndash; Present):</strong> Completed several months of active combat reserve duty during the academic school year. Successfully balanced intensive operational demands with full-time engineering studies, demonstrating strong time management and resilience.</li>
-                <li><strong>Mandatory Service:</strong> Combat Soldier. Executed complex missions in dynamic environments, showcasing exceptional teamwork, rapid decision-making, and problem-solving under extreme pressure.</li>
-            </ul>
-        </div>
-    </section>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Graph Shortest Path &amp; Routing Algorithm | Python</span>
+      <span class="entry-meta">[Year]</span>
+    </div>
+    <ul>
+      <li>Developed an algorithmic routing engine to compute optimal shortest paths across weighted directed and undirected graph topologies using Dijkstra's algorithm.</li>
+      <li>Designed a modular, object-oriented graph architecture and benchmarked runtime performance across sparse and dense datasets.</li>
+    </ul>
+  </div>
 
-    <section class="section">
-        <h2>Volunteering &amp; Social Involvement</h2>
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">Mentor and Tutor, "Perach" Tutorial Project</span>
-                <span class="entry-date">2026</span>
-                <div class="clear"></div>
-            </div>
-            <ul>
-                <li>Tutored and prepared high school students experiencing academic difficulties for their matriculation exams (Bagrut).</li>
-                <li>Built personalized learning plans and simplified complex educational materials.</li>
-                <li>Developed strong interpersonal skills, including patience, active listening, and the ability to empower and build students' self-confidence.</li>
-            </ul>
-        </div>
-    </section>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Linux NAS &amp; Server Infrastructure | Linux, Python, Bash, Docker</span>
+      <span class="entry-meta">[Year]</span>
+    </div>
+    <ul>
+      <li>Architected and deployed a custom Network Attached Storage (NAS) and local server environment on a dedicated mini-PC running Ubuntu Server.</li>
+      <li>Automated storage pooling, data management, and backup workflows using modular Bash and Python scripts.</li>
+      <li>Managed containerized service deployments via Docker Compose and implemented proactive fault-monitoring for system health.</li>
+    </ul>
+  </div>
 
-    <section class="section">
-        <h2>Languages</h2>
-        <ul>
-            <li><strong>Hebrew:</strong> Native</li>
-            <li><strong>English:</strong> Highly Proficient (Reading, Writing, Speaking)</li>
-        </ul>
-    </section>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Electrostatic Boundary-Value Problem Modeling | MATLAB</span>
+      <span class="entry-meta">[Year]</span>
+    </div>
+    <ul>
+      <li>Modeled electrostatic potential and field distributions for a point charge above a conducting plane using analytical (Method of Images) and numerical approaches.</li>
+      <li>Implemented iterative Finite Difference Method (FDM) solvers to compute spatial potential gradients and surface charge density.</li>
+      <li>Validated numerical convergence rates and grid error tolerances against closed-form analytical equations, generating 2D and 3D field visualizations.</li>
+    </ul>
+  </div>
+
+  <h2>Experience &amp; Military Service</h2>
+
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Independent Business Owner | Certified Rope Access Specialist</span>
+      <span class="entry-meta">[MM/YYYY – MM/YYYY]</span>
+    </div>
+    <ul>
+      <li>Founded and managed a specialized high-altitude rope access enterprise, directing end-to-end technical execution and client operations.</li>
+      <li>Led high-risk technical projects with strict adherence to safety protocols, regulatory compliance, risk assessment, and real-time problem-solving.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">IDF Elite Special Forces (Duvdevan Unit) | Combat Role</span>
+      <span class="entry-meta">2018 – 2021</span>
+    </div>
+    <ul>
+      <li>Served in a classified special operations unit, planning and executing high-stakes missions in unpredictable, dynamic environments.</li>
+      <li>Applied rapid critical thinking, decisive execution, and cross-team collaboration under extreme operational pressure.</li>
+    </ul>
+  </div>
 
 </body>
 </html>
